@@ -6,6 +6,7 @@ A minimal Go HTTP server that returns `Hello world from Magic Containers` - read
 
 - `main.go` - HTTP server listening on port `8080`
 - `Dockerfile` - Multi-stage build producing a tiny Alpine-based image
+- `docker-compose.yml` - Local development setup with Redis
 - `.github/workflows/deploy.yml` - GitHub Actions workflow to build, push to GitHub Container Registry, and deploy to Magic Containers
 
 ## Run locally
