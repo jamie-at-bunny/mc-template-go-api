@@ -1,0 +1,23 @@
+{
+  "id": "go-api",
+  "name": "Go API",
+  "description": "Simple Go HTTP API that returns Hello world from Magic Containers.",
+  "icon": "code",
+  "containers": [
+    {
+      "name": "app",
+      "imageNamespace": "library",
+      "imageName": "golang",
+      "imageTag": "1.25-alpine",
+      "environmentVariables": [],
+      "volumes": [],
+      "endpoints": [
+        {
+          "displayName": "HTTP",
+          "type": "CDN",
+          "containerPort": 8080
+        }
+      ]
+    }
+  ]
+}
